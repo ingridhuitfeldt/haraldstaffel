@@ -12,7 +12,8 @@ Skal ligge på https://haraldstaffel.no via GitHub Pages.
 
 - [ ] Registrer haraldstaffel.no og pek DNS til GitHub Pages
 - [ ] Sett inn Formspree-ID i skjemaet (`[FORMSPREE-ID]` i `index.html`)
-- [ ] Fyll inn eller fjern `[E-POST]`, `[TELEFON]`, `[INSTAGRAM]` og `[FACEBOOK]`
+- [ ] Fyll inn eller fjern `[INSTAGRAM]` og `[FACEBOOK]`
+- [ ] Bytt Ingrids e-postadresse med en egen adresse for Haralds Taffel
 - [ ] Tillatelse fra fotografene og musikerne på All Blues-opptaket
 - [ ] Personvernerklæring for skjemaet
 - [ ] Slå på GitHub Pages
