@@ -1,6 +1,6 @@
 # Haralds Taffel
 
-Nettside for Haralds Taffel: jazzvokalist Harald Relling Nielsen med band til leie.
+Nettside for Haralds Taffel: jazzvokalist Harald Relling Nielsen med band til fest og selskap.
 Skal ligge på https://haraldstaffel.no via GitHub Pages.
 
 - `index.html`: hele siden
