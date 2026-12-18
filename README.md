@@ -10,9 +10,9 @@ Skal ligge på https://haraldstaffel.no via GitHub Pages.
 
 ## Gjenstår før lansering
 
-- [ ] Registrer haraldstaffel.no og pek DNS til GitHub Pages
-- [ ] Skjema tatt ut 2026-12-18; ligger i commit 01abcc3 hvis det skal inn igjen med Formspree
-- [ ] Instagram og Facebook tatt ut 2026-12-18; legg inn lenker når kontoene finnes
-- [ ] Tillatelse fra fotografene og musikerne på All Blues-opptaket
-- [ ] Personvernerklæring for skjemaet
-- [ ] Slå på GitHub Pages
+- [x] Registrer haraldstaffel.no og pek DNS til GitHub Pages (2026-12-18)
+- [x] Slå på GitHub Pages (2026-12-18)
+- [x] Tillatelse fra fotografene og musikerne på All Blues-opptaket
+- [ ] HTTPS: slå på «Enforce HTTPS» når GitHub har laget sertifikatet
+- [x] Instagram @haraldstaffel opprettet og lenket i bunnteksten (2026-12-18). Facebook venter
+- [ ] Skjema tatt ut 2026-12-18; ligger i commit 01abcc3 hvis det skal inn igjen med Formspree. Trenger da personvernerklæring
