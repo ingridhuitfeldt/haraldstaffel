@@ -14,6 +14,5 @@ Skal ligge på https://haraldstaffel.no via GitHub Pages.
 - [x] Slå på GitHub Pages (2026-12-18)
 - [x] Tillatelse fra fotografene og musikerne på All Blues-opptaket
 - [ ] HTTPS: slå på «Enforce HTTPS» når GitHub har laget sertifikatet
-- [ ] Oppdater Creo-satsen i Pris-avsnittet når Creo endrer den (står nå «i 2026 er 6 200 kr»)
 - [x] Instagram @haraldstaffel opprettet og lenket i bunnteksten (2026-12-18). Facebook venter
 - [ ] Skjema tatt ut 2026-12-18; ligger i commit 01abcc3 hvis det skal inn igjen med Formspree. Trenger da personvernerklæring
