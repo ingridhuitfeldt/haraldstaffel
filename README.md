@@ -15,4 +15,5 @@ Skal ligge på https://haraldstaffel.no via GitHub Pages.
 - [x] Tillatelse fra fotografene og musikerne på All Blues-opptaket
 - [x] HTTPS: sertifikat og «Enforce HTTPS» på 2026-12-19 (sertifikatet fornyes av GitHub)
 - [x] Instagram @haraldstaffel opprettet og lenket i bunnteksten (2026-12-18). Facebook venter
+- [x] Google Search Console (2026-12-20), på kontoen HaraldsTaffelBooking@gmail.com. Sidekart sendt inn og indeksering bedt om. `google2ced9c8adcd7c3f7.html` må ligge i rota, ellers mister kontoen bekreftelsen
 - [ ] Skjema tatt ut 2026-12-18; ligger i commit 01abcc3 hvis det skal inn igjen med Formspree. Trenger da personvernerklæring
